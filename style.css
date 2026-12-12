@@ -455,3 +455,103 @@ nav a {
     color: white;
     border-color: #494960;
 }
+/* ======================================
+   WHISPER PUBLIC COMMENTS
+====================================== */
+
+.comments-section {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.comments-section h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comment-item {
+    background: #f5f3ff;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.comment-item strong {
+    color: #6654d9;
+    font-size: 13px;
+}
+
+.comment-item p {
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.comment-item small {
+    color: #777;
+    font-size: 11px;
+}
+
+.no-comments {
+    color: #888;
+    font-size: 13px;
+}
+
+.comment-form {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comment-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.comment-submit {
+    background: #6654d9;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: flex-start;
+}
+
+.comment-submit:hover {
+    background: #5140bd;
+}
+
+.comment-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Dark mode */
+
+.dark-mode .comment-item {
+    background: #29243f;
+}
+
+.dark-mode .comment-input {
+    background: #222;
+    color: white;
+    border-color: #444;
+}
+
+.dark-mode .comments-section {
+    border-color: #444;
+}
