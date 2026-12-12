@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WHISPER | Confessions</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            WHISPER<span>.</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="confessions.html">Confessions</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <button class="theme-btn" id="themeBtn">
+            Dark Mode
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="hero">
+
+            <h1>Community Confessions</h1>
+
+            <p>
+                Every story matters. Read, share and connect
+                with people around the world.
+            </p>
+
+        </section>
+
+
+        <!-- WRITE CONFESSION -->
+        <section class="write-section" id="write">
+
+            <h2>What's on your mind?</h2>
+
+            <form id="confessionForm">
+
+                <select id="category" required>
+
+                    <option value="">Choose a category</option>
+
+                    <option value="Love">Love</option>
+
+                    <option value="Friendship">Friendship</option>
+
+                    <option value="Secrets">Secrets</option>
+
+                    <option value="Life">Life</option>
+
+                    <option value="Regrets">Regrets</option>
+
+                </select>
+
+
+                <textarea id="confessionInput" placeholder="Write your confession here..." maxlength="1000"
+                    required></textarea>
+
+
+                <div class="form-footer">
+
+                    <span id="characterCount">0 / 1000</span>
+
+                    <button type="submit">
+                        Post Confession
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- CONFESSION FEED -->
+        <section class="feed-section">
+
+            <h2>Recent Confessions</h2>
+
+
+            <div class="search-container">
+
+                <input type="search" id="searchInput" placeholder="Search confessions...">
+
+            </div>
+
+
+
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-category="All">All</button>
+
+                <button class="filter-btn" data-category="Love">Love</button>
+
+                <button class="filter-btn" data-category="Friendship">Friendship</button>
+
+                <button class="filter-btn" data-category="Secrets">Secrets</button>
+
+                <button class="filter-btn" data-category="Life">Life</button>
+
+                <button class="filter-btn" data-category="Regrets">Regrets</button>
+
+            </div>
+
+
+            <div id="confessionsList"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 WHISPER. Your voice matters.</p>
+    </footer>
+
+</body>
+
+</html>
